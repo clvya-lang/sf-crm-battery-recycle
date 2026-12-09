@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "HazMat_Manifest__c",
+        "referenceId": "HazMat_Manifest__cRef1"
+      },
+      "Name": "HM-2026-8812",
+      "Battery_Intake_Lot__c": "@Battery_Intake_Lot__cRef1",
+      "Manifest_Tracking_Number__c": "004819221JJK",
+      "DOT_Compliant__c": true,
+      "Recovery_Yield_Percent__c": 94.5
+    }
+  ]
+}

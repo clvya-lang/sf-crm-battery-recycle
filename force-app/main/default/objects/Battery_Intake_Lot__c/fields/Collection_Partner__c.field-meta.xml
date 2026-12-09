@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Collection_Partner__c</fullName>
+    <label>Collection Partner</label>
+    <type>Lookup</type>
+    <referenceTo>Collection_Partner__c</referenceTo>
+    <relationshipName>Battery_Intake_Lots</relationshipName>
+    <relationshipLabel>Battery Intake Lots</relationshipLabel>
+</CustomField>

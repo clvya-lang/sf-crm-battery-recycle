@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Collection_Partner__c",
+        "referenceId": "Collection_Partner__cRef1"
+      },
+      "Name": "Metro EV Service Hub",
+      "Partner_Type__c": "EV Dealership",
+      "EPA_Handler_ID__c": "VAD009841221",
+      "Active_Contract__c": true
+    },
+    {
+      "attributes": {
+        "type": "Collection_Partner__c",
+        "referenceId": "Collection_Partner__cRef2"
+      },
+      "Name": "NovaCloud Data Center #4",
+      "Partner_Type__c": "Data Center",
+      "EPA_Handler_ID__c": "VAD007721904",
+      "Active_Contract__c": true
+    }
+  ]
+}

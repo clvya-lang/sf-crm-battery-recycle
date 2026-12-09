@@ -1,0 +1,26 @@
+[
+  {
+    "sobject": "Collection_Partner__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Collection_Partner__c.json"
+    ]
+  },
+  {
+    "sobject": "Battery_Intake_Lot__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Battery_Intake_Lot__c.json"
+    ]
+  },
+  {
+    "sobject": "HazMat_Manifest__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "HazMat_Manifest__c.json"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Battery_Intake_Lot__c",
+        "referenceId": "Battery_Intake_Lot__cRef1"
+      },
+      "Name": "BAT-LOT-2026-01",
+      "Collection_Partner__c": "@Collection_Partner__cRef1",
+      "Chemistry_Type__c": "Lithium-Ion (NMC)",
+      "Gross_Weight_Kg__c": 1450.5,
+      "Thermal_Risk_Level__c": "Moderate"
+    },
+    {
+      "attributes": {
+        "type": "Battery_Intake_Lot__c",
+        "referenceId": "Battery_Intake_Lot__cRef2"
+      },
+      "Name": "BAT-LOT-2026-02",
+      "Collection_Partner__c": "@Collection_Partner__cRef2",
+      "Chemistry_Type__c": "Lead-Acid",
+      "Gross_Weight_Kg__c": 3200.0,
+      "Thermal_Risk_Level__c": "Low"
+    }
+  ]
+}

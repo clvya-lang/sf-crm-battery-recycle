@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Partner_Type__c</fullName>
+    <label>Partner Type</label>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>EV Dealership</fullName>
+                <default>true</default>
+                <label>EV Dealership</label>
+            </value>
+            <value>
+                <fullName>Data Center</fullName>
+                <default>false</default>
+                <label>Data Center</label>
+            </value>
+            <value>
+                <fullName>Municipal Drop-Off</fullName>
+                <default>false</default>
+                <label>Municipal Drop-Off</label>
+            </value>
+            <value>
+                <fullName>Electronics Retailer</fullName>
+                <default>false</default>
+                <label>Electronics Retailer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
